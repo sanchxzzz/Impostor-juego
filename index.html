@@ -1,0 +1,40 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juego del Impostor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container" id="pantallaInicio">
+    <h1>Juego del Impostor</h1>
+    
+    <label for="numJugadores">Cantidad de jugadores:</label>
+    <input type="number" id="numJugadores" min="3" max="30" value="4">
+    
+    <label for="numImpostores">Cantidad de impostores:</label>
+    <input type="number" id="numImpostores" min="1" max="5" value="1">
+    
+    <div id="nombresJugadoresContainer"></div>
+    
+    <button id="btnEmpezar">Empezar Juego</button>
+  </div>
+
+  <div class="container" id="pantallaJuego" style="display:none;">
+    <h2 id="turnoActual">Turno de: </h2>
+    <h3 id="palabraJugador">Palabra: </h3>
+    
+    <div id="votacionesContainer" style="display:none;">
+      <h3>Votaciones</h3>
+      <div id="votos"></div>
+    </div>
+
+    <div id="resultadoVotacion" style="margin-top:15px; font-weight:bold;"></div>
+    
+    <button id="btnSiguienteTurno" style="margin-top:20px;">Siguiente Turno</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
